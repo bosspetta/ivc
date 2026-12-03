@@ -182,6 +182,11 @@
     font-size: 1.5rem;
     table-layout: fixed;
     border-collapse: collapse;
+    scroll-margin-top: $spacing-md;
+
+    &:focus {
+      outline: none;
+    }
 
     th,
     td {
@@ -215,6 +220,7 @@
 
     tbody tr {
       transition: background-color 0.3s ease;
+      scroll-margin-top: $spacing-md;
 
       &:hover {
         background-color: rgba(79, 70, 229, 0.04);
@@ -222,6 +228,16 @@
 
       &.is-highlighted {
         background-color: rgba(249, 115, 22, 0.18);
+      }
+
+      // Fila de verbo + fila de nota: se comportan como un único bloque
+      &.has-note > td:not([rowspan]) {
+        border-bottom: none;
+      }
+
+      &.has-note:hover + .verb-list__note-row:not(.is-highlighted),
+      &.has-note:not(.is-highlighted):has(+ .verb-list__note-row:hover) {
+        background-color: rgba(79, 70, 229, 0.04);
       }
     }
 
@@ -251,6 +267,14 @@
         }
       }
 
+      .verb-list__note-row {
+        display: none;
+      }
+
+      .verb-list__preferred-note--mobile {
+        display: block;
+      }
+
       td {
         border-bottom: none;
         padding: $spacing-sm 0;
@@ -277,6 +301,36 @@
   &__form--block {
     display: flex;
     align-items: center;
+  }
+
+  &__form--preferred {
+    font-weight: 700;
+  }
+
+  &__form--secondary {
+    color: rgba(var(--color-ink-rgb), 0.5);
+  }
+
+  &__note-row > td {
+    padding-top: 0;
+    vertical-align: top;
+  }
+
+  &__preferred-note {
+    font-family: $font-family-base;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: rgba(var(--color-ink-rgb), 0.6);
+
+    strong {
+      color: $color-text;
+      font-weight: 700;
+    }
+  }
+
+  &__preferred-note--mobile {
+    display: none;
+    margin-top: $spacing-sm;
   }
 
   &__form__location {

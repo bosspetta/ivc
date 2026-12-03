@@ -177,7 +177,9 @@
       "pastSimple": "Pasado simple",
       "pastParticiple": "Participio",
       "translationAndExample": "Traducción y ejemplo"
-    }
+    },
+    "preferredNote": "Las dos formas son correctas, pero hoy en día la más usada es <strong>{{form}}</strong>.",
+    "preferredNoteBoth": "Las dos formas son correctas, pero hoy en día las más usadas son <strong>{{pastSimple}}</strong> (pasado simple) y <strong>{{pastParticiple}}</strong> (participio)."
   },
   "progress": {
     "title": "Mi progreso",

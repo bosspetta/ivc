@@ -415,6 +415,16 @@ export const DIALECT_VARIANTS = {
   outleap: { pastSimple: { us: 'outleaped', uk: 'outleapt' }, pastParticiple: { us: 'outleaped', uk: 'outleapt' } },
 }
 
+// Verbos con dos formas válidas (sin ser variante US/UK) en los que una de
+// ellas es claramente la más usada hoy en día. En la lista de verbos esa
+// forma se resalta y se añade una nota aclaratoria bajo las formas.
+export const PREFERRED_FORMS = {
+  light: { pastSimple: 'lit', pastParticiple: 'lit' },
+  wake: { pastSimple: 'woke', pastParticiple: 'woken' },
+  quit: { pastSimple: 'quit', pastParticiple: 'quit' },
+  show: { pastParticiple: 'shown' },
+}
+
 // Verbos cuyo pasado simple y/o participio se escriben igual que el
 // infinitivo pero se PRONUNCIAN de forma distinta (p. ej. "read" /riːd/ en
 // infinitivo pero /rɛd/ en pasado). La síntesis de voz del navegador no

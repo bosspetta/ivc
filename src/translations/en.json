@@ -178,7 +178,9 @@
       "pastParticiple": "Past participle",
       "translationAndExample": "Translation and example",
       "example": "Example"
-    }
+    },
+    "preferredNote": "Both forms are correct, but <strong>{{form}}</strong> is the most common today.",
+    "preferredNoteBoth": "Both forms are correct, but <strong>{{pastSimple}}</strong> (simple past) and <strong>{{pastParticiple}}</strong> (past participle) are the most common today."
   },
   "progress": {
     "title": "My progress",
